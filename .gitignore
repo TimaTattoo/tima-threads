@@ -1,0 +1,27 @@
+# --- НІКОЛИ не заливати: вхід у Threads (куки, сесії) і логи ---
+threads-robot/profiles/
+threads-robot/logs/
+__pycache__/
+*.pyc
+
+# --- медіа: великі файли й фото клієнтів ---
+projects/*/MEDIA FOR ME/
+projects/*/ВІДІБРАНЕ/
+projects/*/МУСОР/
+projects/*/НА ПЕРЕВІРКУ/
+projects/*/РЕФЕРЕНСИ/
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.mp4
+*.mov
+*.MOV
+*.MP4
+
+# --- старе й тимчасове ---
+threads-autoposter/
+threads/
+inbox/
+desktop.ini
+Thumbs.db

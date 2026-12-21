@@ -1,0 +1,98 @@
+{
+  "timezone": "Europe/Warsaw",
+  "headless": true,
+  "browser_channel": "chrome",
+  "min_lead_minutes": 20,
+  "accounts": [
+    {
+      "name": "Tima Tattoo",
+      "enabled": true,
+      "expected_username": "_tima.tattoo_",
+      "bank": "../projects/Tima Tattoo/threads/bank.csv",
+      "log": "../projects/Tima Tattoo/threads/queue_log.csv",
+      "step_minutes": 15,
+      "active_from": "00:00",
+      "active_to": "23:59",
+      "posts_per_day": 96,
+      "horizon_hours": 96,
+      "repeat_after_runs": 7,
+      "max_repeats": 1,
+      "max_scheduled": 96,
+      "giveaway_active": true,
+      "media_dir": "../projects/Tima Tattoo/ВІДІБРАНЕ",
+      "media_share": 0.3,
+      "media_folders": [
+        "роботи",
+        "ескізи",
+        "процес",
+        "загальне",
+        "пірсинг",
+        "клуб",
+        "особисте"
+      ],
+      "media_general": [
+        "роботи",
+        "загальне"
+      ],
+      "media_theme_map": {
+        "процес": "процес",
+        "життя майстра": "процес",
+        "пошук моделей": "ескізи",
+        "ескіз": "ескізи",
+        "клуб-промо": "клуб"
+      },
+      "media_reuse": [
+        "клуб",
+        "особисте"
+      ]
+    },
+    {
+      "name": "Urban Street Club",
+      "enabled": true,
+      "expected_username": "urban_street.club",
+      "bank": "../projects/Urban Street Club/threads/bank.csv",
+      "log": "../projects/Urban Street Club/threads/queue_log.csv",
+      "step_minutes": 15,
+      "active_from": "00:00",
+      "active_to": "23:59",
+      "posts_per_day": 96,
+      "horizon_hours": 96,
+      "repeat_after_runs": 7,
+      "max_repeats": 0,
+      "max_scheduled": 96,
+      "giveaway_active": false,
+      "media_dir": "../projects/Urban Street Club/ВІДІБРАНЕ",
+      "media_share": 0.3,
+      "media_folders": [
+        "машини",
+        "івенти",
+        "урбан",
+        "андерграунд",
+        "бренд"
+      ],
+      "media_general": [
+        "машини",
+        "урбан",
+        "андерграунд",
+        "івенти"
+      ],
+      "media_theme_map": {
+        "дискусія-авто": "машини",
+        "moto": "машини",
+        "заходи": "івенти",
+        "анонс": "івенти",
+        "ком'юніті": "івенти",
+        "комʼюніті": "івенти",
+        "społeczność": "івенти",
+        "засновники": "івенти",
+        "graffiti": "андерграунд",
+        "skate": "андерграунд",
+        "music": "андерграунд",
+        "культура": "урбан",
+        "lifestyle": "урбан",
+        "думка": "урбан"
+      }
+    }
+  ],
+  "min_free_slots_to_refill": 4
+}
