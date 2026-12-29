@@ -6,7 +6,7 @@ echo === Встановлення Threads Robot ===
 echo Використовую: %PY%
 %PY% --version || goto nopy
 %PY% -m pip install --upgrade pip
-%PY% -m pip install --upgrade playwright tzdata || goto pipfail
+%PY% -m pip install --upgrade playwright tzdata pytest || goto pipfail
 %PY% -m playwright install chromium || goto pipfail
 %PY% -c "import playwright.sync_api; print('Playwright OK')" || goto pipfail
 echo.

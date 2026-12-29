@@ -32,7 +32,8 @@ class FakeUI:
     def is_logged_in(self): return True
     def snap(self, n): pass
     def discard(self): pass
-    def schedule_post(self, text, when, user, dry=False, media=None): FakeUI.calls.append((when, text, media))
+    def schedule_post(self, text, when, user, dry=False, media=None, topic="", location=""):
+        FakeUI.calls.append((when, text, media, topic, location)); return topic, location
 
 class FakeCtx:
     pages = [type("P", (), {"wait_for_timeout": lambda s, ms: None})()]
@@ -41,8 +42,14 @@ class FakeCtx:
 def test_fill_end_to_end(monkeypatch):
     import robot.threads_ui as T
     tmp = Path(tempfile.mkdtemp()); root = tmp / "threads-robot"; root.mkdir()
-    shutil.copytree("/tmp/rt/projects", tmp / "projects")
     shutil.copy(Path(M.ROOT) / "config.json", root / "config.json")
+    import json, csv
+    name = json.load(open(root / "config.json", encoding="utf-8"))["accounts"][0]["name"]
+    d = tmp / "projects" / name / "threads"; d.mkdir(parents=True)
+    with open(d / "bank.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, ["id", "theme", "text", "variant_of", "times_used", "status"]); w.writeheader()
+        for i in range(1, 21):
+            w.writerow({"id": f"TT-{i:03d}", "theme": "t", "text": f"post {i}", "times_used": 0, "status": "ready"})
     monkeypatch.setattr(M, "ROOT", root); monkeypatch.setattr(M, "LOGS", root / "logs")
     monkeypatch.setattr(T, "ThreadsUI", FakeUI)
     monkeypatch.setattr(M, "launch", lambda *a: FakeCtx())
@@ -50,6 +57,7 @@ def test_fill_end_to_end(monkeypatch):
     cfg, accs = M.load()
     tima = accs[0]
     tima.max_scheduled, tima.step_minutes, tima.media_dir = 25, 30, ""   # сценарій ліміту Threads
+    tima.hold_undated = False                               # пауза з реального config.json тут не потрібна
     M.fill_account(None, cfg, tima)
     lg = read_csv(tima.log)
     ids = [r["id"] for r in lg]
@@ -122,3 +130,16 @@ def test_media_reuse(tmp_path):
         f, _ = MD.choose(tmp_path, {"media_type": "клуб", "media_count": "1"}, 0, spec=spec)
         MD.mark_used(tmp_path, f, spec)
         assert (tmp_path / "клуб" / "poster.jpg").exists()
+
+
+def test_topic_location_choice():
+    import random
+    from robot.planner import Account, choose_topic, choose_location
+    a = Account(name="x", bank="", log="", topics={"Warszawa Tattoo": 5, "Tattoo Threads": 3},
+                topic_by_theme={"клуб-промо": "Warszawa"}, location="Warszawa", location_share=0.8)
+    rng = random.Random(1)
+    got = [choose_topic(a, {"theme": "роботи"}, rng) for _ in range(200)]
+    assert set(got) == {"Warszawa Tattoo", "Tattoo Threads"} and got.count("Warszawa Tattoo") > got.count("Tattoo Threads")
+    assert choose_topic(a, {"theme": "клуб-промо"}, rng) == "Warszawa"
+    locs = [choose_location(a, rng) for _ in range(200)]
+    assert 130 < locs.count("Warszawa") < 190

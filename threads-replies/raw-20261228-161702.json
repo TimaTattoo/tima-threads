@@ -1,0 +1,11 @@
+{
+ "account": null,
+ "collected_at": "2026-12-28T16:16:52",
+ "activity": [],
+ "threads": [],
+ "errors": [
+  {
+   "stop": "не підтвердив акаунт _tima.tattoo_, бачу: None"
+  }
+ ]
+}

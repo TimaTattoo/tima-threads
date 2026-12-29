@@ -19,9 +19,15 @@ projects/*/РЕФЕРЕНСИ/
 *.MOV
 *.MP4
 
+# --- резервні копії Claude ---
+backup-*/
+
 # --- старе й тимчасове ---
 threads-autoposter/
 threads/
 inbox/
 desktop.ini
 Thumbs.db
+
+# --- публічний шаблон (окремий репозиторій) ---
+public-template/

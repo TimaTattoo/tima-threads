@@ -3,9 +3,13 @@
   "headless": true,
   "browser_channel": "chrome",
   "min_lead_minutes": 20,
+  "min_free_slots_to_refill": 4,
+  "notify": true,
   "accounts": [
     {
       "name": "Tima Tattoo",
+      "batch_prefix": "TIMA",
+      "hold_undated": true,
       "enabled": true,
       "expected_username": "_tima.tattoo_",
       "bank": "../projects/Tima Tattoo/threads/bank.csv",
@@ -44,10 +48,26 @@
       "media_reuse": [
         "клуб",
         "особисте"
-      ]
+      ],
+      "topics": {
+        "Warszawa Tattoo": 6,
+        "Tattoo Threads": 3,
+        "Art Threads": 1
+      },
+      "topic_by_theme": {
+        "клуб-промо": "Warszawa"
+      },
+      "topic_share": 1.0,
+      "location": "Warszawa",
+      "location_share": 0.0,
+      "night_from": "23:00",
+      "night_to": "08:00",
+      "night_step_minutes": 90
     },
     {
       "name": "Urban Street Club",
+      "batch_prefix": "URBAN",
+      "hold_undated": true,
       "enabled": true,
       "expected_username": "urban_street.club",
       "bank": "../projects/Urban Street Club/threads/bank.csv",
@@ -91,8 +111,21 @@
         "культура": "урбан",
         "lifestyle": "урбан",
         "думка": "урбан"
-      }
+      },
+      "topics": {
+        "Варшава": 5,
+        "Cars of Threads": 4,
+        "Bikers of Threads": 1
+      },
+      "topic_by_theme": {
+        "moto": "Bikers of Threads"
+      },
+      "topic_share": 0.0,
+      "location": "Warszawa",
+      "location_share": 0.0,
+      "night_from": "23:00",
+      "night_to": "08:00",
+      "night_step_minutes": 90
     }
-  ],
-  "min_free_slots_to_refill": 4
+  ]
 }
