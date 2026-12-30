@@ -1,6 +1,6 @@
 """Вирішує без токенів і без інтернету, чи вартий коментар уваги майстра.
 
-classify(текст) -> (категорія, причина) або (None, причина пропуску).
+classify(текст, пост) -> (категорія, причина) або (None, причина пропуску).
 Слова можна дописувати: частина слова ловить усі закінчення (укр, рос, польська, англ).
 """
 import re
@@ -9,6 +9,9 @@ OFFER = "💼 Пропозиція"
 CLIENT = "🖤 Хоче тату"
 EXPERT = "🎓 Потрібна порада майстра"
 QUESTION = "❓ Питання до тебе"
+TALK = "💬 Відписали на твою відповідь"
+TATTOO_TALK = "🎨 Про тату"
+DELICATE = "🤍 Делікатне, відповідай сам"
 
 TATTOO = (r"тату|татух|партак|наби(?:т|в|л|ю)|\bби(?:ти|ть)\b|перебит|перекри|рукав|ескіз|эскиз|блекворк|леттер|"
           r"tatua|\btatt|dziar|r[eę]kaw|szkic|wzór|blackwork|letter|cover")
@@ -29,15 +32,26 @@ RULES = [
 ]
 
 SPAM = (r"https?://(?!(?:www\.)?(?:threads|instagram)\.)|\bt\.me/|\bмонобанк|\bмоно\b.{0,5}\d{4}|\b\d{4}\s?\d{4}\s?\d{4}\s?\d{4}|(?:бер[ауіи]|на)\s+збір|\bзбір\b.{0,20}(?:на|для)|донат|zrzutk|"
-        r"репост|криптовалют|\bcrypto|казино|casino|ставки на спорт|заробіток|заработок|zarobek|просування|продвижени[ея]|потрібен сайт")
-OTHER_MASTER = r"записал[аи]?с[ья].{0,12}(?:мастер|майстр)|(?:мій|мой|моя|m[oó]j) (?:майстер|мастер|tatua)"
+        r"репост|криптовалют|\bcrypto|казино|casino|ставки на спорт|заробіток|заработок|zarobek|просування|продвижени[ея]|потрібен сайт|"
+        r"бухгалтер|мастер на час|майстер на годину|złota rączka|сантехні|ремонт квартир|застосунок для|наші послуги|наши услуги|nasza oferta|підписуйтесь|подписывайтесь|\+?\d[\d\s()-]{8,}\d")
+OTHER_MASTER = r"записал[аи]?с[ья].{0,12}(?:мастер|майстр)|(?:мій|мой|моя|свой|свій|m[oó]j|sw[oó]j) (?:майстер|мастер|tatua)"
+
+
+# Хвороба, втрата, війна, абʼюз: шаблон тут недоречний, відповідає лише людина
+SENSITIVE = (r"болі[юєв]\w* сильно|болею|хвор(?:і|ію|ію|а|ий|об)|лікуван|лечени|онколог|\bрак(?:у|ом)?\b(?! ?(?:й|і|и) )|інвалід|инвалид|інсулін|инсулин|диабет|діабет|депрес|"
+             r"помер|умер|загину|погиб|похорон|вже немає|уже нет в|втрат(?:ила|ив|а)\b|потерял[аи]? (?:мам|пап|муж|брат|сестр|друг|ребен)|самогуб|суицид|"
+             r"\bзсу\b|бригад|на фронті|на фронте|полон[іу]?\b.{0,10}(?:рос|рус)|обстріл|umar[lł]|śmier[cć]|\bzmar[lł]|chorob|choruj|\brak(?:a|iem)?\b|depresj|niepełnospraw")
+
+
+def delicate(low):
+    return bool(re.search(SENSITIVE, low))
 
 
 def clean(text):
     return re.sub(r"\s+", " ", (text or "").replace("ʼ", "'").replace("’", "'")).strip()
 
 
-def classify(text):
+def classify(text, parent="", about_post=None, body=None, motif=None):
     t = clean(text)
     low = t.lower()
     if not t or low in ("вам ответили", "вам відповіли"):
@@ -47,6 +61,8 @@ def classify(text):
         return None, "схоже на рекламу або збір"
     if not words:
         return None, "лише емодзі"
+    if delicate(low):
+        return DELICATE, "особиста або болюча тема"
     if re.search(OTHER_MASTER, low) and "?" not in low:
         return None, "про іншого майстра"
     for cat, why, rx in RULES:
@@ -62,4 +78,8 @@ def classify(text):
         return EXPERT, "має сумнів або проблему"
     if asks:
         return QUESTION, "питання"
+    if about and len(words) >= 2:
+        return TATTOO_TALK, "говорить про тату"
+    if motif and re.search(about_post, clean(parent).lower()) and (re.search(motif, low) or re.search(body, low)):
+        return TATTOO_TALK, "називає ідею або місце"
     return None, "звичайна реакція"

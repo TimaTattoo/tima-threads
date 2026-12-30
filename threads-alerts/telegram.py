@@ -61,3 +61,20 @@ def send_row(cfg, row, category):
 
 def send_text(cfg, text):
     call(cfg["token"], "sendMessage", chat_id=cfg["chat_id"], text=text)
+
+
+def post(cfg, text, buttons=None, **kw):
+    """Надсилає повідомлення (HTML) і повертає його номер. buttons: ряди з кнопками."""
+    if buttons is not None:
+        kw["reply_markup"] = {"inline_keyboard": buttons}
+    return call(cfg["token"], "sendMessage", chat_id=cfg["chat_id"], text=text, parse_mode="HTML",
+                link_preview_options={"is_disabled": True}, **kw)["message_id"]
+
+
+def edit(cfg, msg_id, text, buttons=None):
+    try:
+        call(cfg["token"], "editMessageText", chat_id=cfg["chat_id"], message_id=msg_id, text=text, parse_mode="HTML",
+             link_preview_options={"is_disabled": True}, reply_markup={"inline_keyboard": buttons or []})
+    except TelegramError as e:
+        if "not modified" not in str(e):
+            raise
