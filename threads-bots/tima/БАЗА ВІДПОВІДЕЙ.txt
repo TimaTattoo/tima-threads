@@ -1,0 +1,600 @@
+БАЗА ВІДПОВІДЕЙ, Tima Tattoo (@_tima.tattoo_)
+
+Як правити:
+- кожен рядок, що починається з "- ", це одна готова відповідь. Можна міняти, видаляти, дописувати свої.
+- "## назва" не міняй: за нею бот знаходить розділ. [чернетка] = лише показує тобі карткою. [авто] = може відповісти сам, якщо немає слова-тригера.
+- УКР і ПОЛ: мова людини. На російський коментар бот відповідає українською.
+- не пиши "набив/набила", "zrobiłeś/zrobiłaś": бот не знає, хлопець це чи дівчина.
+- однакові фрази з базою Urban не використовуй: у кожного акаунта свої.
+- після збереження файлу бот сам підхопить зміни.
+
+=== КЛІЄНТИ: лише картка з твоїм підтвердженням ===
+
+## ціна [чернетка]
+Коли: питає, скільки коштує
+УКР
+- Залежить від розміру, місця й деталей. Що саме хочеш і куди? Скажу точніше 🖤
+- Тут без ідеї пальцем в небо) Скинь у дірект, що хочеш і приблизний розмір, порахую
+- Ціна йде від розміру й складності. Маєш ескіз чи поки тільки думка?
+- Напиши в дірект ідею, місце й розмір у сантиметрах, і я скажу нормальну цифру, а не «від»
+ПОЛ
+- Zależy od rozmiaru, miejsca i detali. Co chcesz i gdzie? Wtedy powiem konkretnie 🖤
+- Bez pomysłu to strzelanie w ciemno) Wrzuć na priv, co chcesz i jaki rozmiar, policzę
+- Cena idzie od wielkości i szczegółów. Masz już projekt czy na razie sam pomysł?
+- Napisz na priv pomysł, miejsce i rozmiar w cm, podam normalną kwotę, a nie „od”
+
+## запис [чернетка]
+Коли: хоче записатися, питає про вільний час
+УКР
+- Пиши в дірект, підберемо день 🖤 Що робимо?
+- Давай. Кинь у дірект ідею й місце, і одразу подивимось по датах
+- Можна) Тобі зручніше будні чи вихідні? І що плануємо?
+ПОЛ
+- Pisz na priv, znajdziemy dzień 🖤 Co robimy?
+- Dawaj. Wrzuć na priv pomysł i miejsce, od razu zobaczymy terminy
+- Da się) Wolisz tydzień czy weekend? I co planujemy?
+
+## хоче [чернетка]
+Коли: каже, що хоче тату, але без деталей
+УКР
+- О, оце розмова 🖤 Вже є ідея чи поки просто чухається?
+- Напис чи малюнок? Звідси й почнемо)
+- А що зупиняє: ідея, місце чи майстер?
+- Маленьке для себе чи щоб одразу було видно?
+ПОЛ
+- No i to rozumiem 🖤 Jest już pomysł czy na razie tylko swędzi?
+- Napis czy rysunek? Od tego zaczniemy)
+- A co cię powstrzymuje: pomysł, miejsce czy tatuator?
+- Coś małego dla siebie czy od razu na widoku?
+
+## ідея [чернетка]
+Коли: описує, що саме хоче набити
+УКР
+- Звучить добре, це можна дуже класно зібрати 🖤 На яке місце думаєш?
+- О, з цим є що робити. Бачиш це більше чорним і жорстким чи легким?
+- Мені подобається. Є референс чи малюємо з нуля?
+- Ідея вже є, це половина роботи) Який приблизно розмір?
+ПОЛ
+- Brzmi dobrze, da się to fajnie złożyć 🖤 Na jakie miejsce?
+- O, jest co robić. Widzisz to bardziej czarne i ostre czy lekkie?
+- Podoba mi się. Masz referencję czy rysujemy od zera?
+- Pomysł już jest, to połowa roboty) Jaki mniej więcej rozmiar?
+
+## ескіз [чернетка]
+Коли: має ескіз або питає про ескіз
+УКР
+- Кидай ескіз, подивимось 👀 Можна сюди, можна в дірект
+- Покажи, скажу чесно, як воно ляже на тіло. На яке місце хочеш?
+- Можемо взяти твій і доробити під анатомію або намалювати новий. Як тобі ближче?
+ПОЛ
+- Wrzucaj projekt, zobaczymy 👀 Może być tutaj, może na priv
+- Pokaż, powiem szczerze, jak to usiądzie na ciele. Jakie miejsce?
+- Możemy wziąć twój i dopracować pod anatomię albo narysować nowy. Co wolisz?
+
+## рукав [чернетка]
+Коли: говорить про рукав, спину, великий проєкт
+УКР
+- Рукав це вже серйозно 🖤 Одна велика історія чи збираємо по шматках?
+- Великий проєкт люблю найбільше. Вже щось набито там чи шкіра чиста?
+- Тут головне продумати композицію наперед, щоб потім не латати дірки. Який стиль бачиш?
+ПОЛ
+- Duży projekt to już poważnie 🖤 Jedna historia czy składamy z kawałków?
+- Duże rzeczy lubię najbardziej. Jest tam już coś czy skóra czysta?
+- Tu najważniejsza jest kompozycja od początku, żeby potem nie łatać dziur. Jaki styl widzisz?
+
+## перекриття [чернетка]
+Коли: хоче перекрити, оновити або переробити старе
+УКР
+- Перекрити можна багато що, але спершу треба глянути. Кинь фото в дірект, скажу чесно, що вийде
+- Стара дуже темна чи вже вицвіла? Від цього залежить, що зможемо зробити 🖤
+- Оновити чи повністю сховати? Це дві різні роботи)
+ПОЛ
+- Zakryć da się dużo, ale najpierw muszę zobaczyć. Wrzuć zdjęcie na priv, powiem szczerze, co wyjdzie
+- Stary jest bardzo ciemny czy już wyblakł? Od tego zależy, co da się zrobić 🖤
+- Odświeżyć czy całkiem schować? To dwie różne roboty)
+
+## дірект [чернетка]
+Коли: просить написати або пропонує продовжити в приватних
+УКР
+- Пиши мені в дірект, там зручніше ідею покрутити 🖤
+- Давай у дірект. Одразу кидай ідею й місце, щоб не ходити колами)
+- Можна й в інсту: @_tima.tattoo_, там заодно роботи подивишся
+ПОЛ
+- Pisz do mnie na priv, tam łatwiej pogadać o pomyśle 🖤
+- Dawaj na priv. Od razu wrzuć pomysł i miejsce, będzie szybciej)
+- Można też na insta: @_tima.tattoo_, przy okazji zobaczysz prace
+
+## далеко [чернетка]
+Коли: живе не у Варшаві, шкодує, що далеко
+УКР
+- Варшава не втече) Будеш поруч, маякни заздалегідь, підлаштуємось
+- А буваєш у Варшаві хоч іноді? Можна поєднати поїздку з сеансом 🖤
+- З якого ти міста?
+ПОЛ
+- Warszawa nie ucieknie) Jak będziesz w okolicy, daj znać wcześniej, dopasujemy się
+- A bywasz czasem w Warszawie? Można połączyć wyjazd z sesją 🖤
+- Z jakiego miasta jesteś?
+
+## місто [чернетка]
+Коли: питає, де я працюю
+УКР
+- Варшава 🖤 А ти де?
+- Працюю у Варшаві. Ти поруч чи будеш проїздом?
+ПОЛ
+- Warszawa 🖤 A ty skąd?
+- Pracuję w Warszawie. Jesteś blisko czy tylko przejazdem?
+
+## стиль [чернетка]
+Коли: питає, в якому стилі працюю
+УКР
+- Blackwork, готичний леттеринг, whip shading, trash polka. Якщо коротко, чорне й гостре 👾 Що тобі ближче?
+- Більше чорне: леттеринг, blackwork, whip shading. Роботи є в інсті @_tima.tattoo_
+ПОЛ
+- Blackwork, gotyckie litery, whip shading, trash polka. Krótko: czarne i ostre 👾 Co jest ci bliższe?
+- Głównie czarne: lettering, blackwork, whip shading. Prace są na insta @_tima.tattoo_
+
+## гроші [чернетка]
+Коли: хоче, але зараз немає грошей
+УКР
+- Розумію, буває 🖤 Є варіант піти моделлю на мій проєкт, це дешевше. Цікаво?
+- Ідея нікуди не дінеться) А що хочеш, щоб я розумів масштаб?
+- Можна почати з маленького, не обовʼязково одразу рукав 😅
+ПОЛ
+- Rozumiem, bywa 🖤 Można wpaść jako model na mój projekt, wychodzi taniej. Ciekawi cię to?
+- Pomysł nie ucieknie) A co chcesz, żebym wiedział, jaka to skala?
+- Można zacząć od czegoś małego, nie musi być od razu rękaw 😅
+
+## розіграш [чернетка]
+Коли: питає про розіграш або пише, що бере участь
+УКР
+- Умови в закріпленому пості, там усе коротко 🖤 Що набʼєш, якщо пощастить?
+- Глянь закріп, там розписано, що треба зробити)
+ПОЛ
+- Zasady są w przypiętym poście, krótko i konkretnie 🖤 Co zrobisz, jak się poszczęści?
+- Zajrzyj do przypiętego, tam jest wszystko opisane)
+
+## догляд [чернетка]
+Коли: питає про загоєння, догляд, крем
+УКР
+- Скільки днів минуло? Кинь фото в дірект, гляну 🖤
+- Тут краще бачити. Скинь фото в дірект і напиши, чим мажеш
+- Якщо сильно червоне, гаряче або болить дедалі більше, не чекай і йди до лікаря. Якщо просто свербить і лущиться, кинь фото, гляну
+ПОЛ
+- Ile dni minęło? Wrzuć zdjęcie na priv, zerknę 🖤
+- Tu lepiej zobaczyć. Wyślij zdjęcie na priv i napisz, czym smarujesz
+- Jeśli jest mocno czerwone, gorące albo boli coraz bardziej, nie czekaj i idź do lekarza. Jeśli tylko swędzi i się łuszczy, wrzuć zdjęcie, zerknę
+
+=== ПРО ТАТУ БЕЗ СЛІВ-ТРИГЕРІВ: відповідає сам ===
+
+## думає [авто]
+Коли: вагається, не може вибрати, не знає що або куди
+УКР
+- Не поспішай, краще місяць подумати, ніж потім перекривати) Між чим вибираєш?
+- Напиши, що крутиться в голові, допоможу зібрати в одне 🖤
+- Спробуй від місця: де хочеш це бачити щодня?
+- Нехай визріє, хороша ідея сама нагадає про себе)
+ПОЛ
+- Bez pośpiechu, lepiej miesiąc pomyśleć niż potem zakrywać) Między czym wybierasz?
+- Napisz, co chodzi ci po głowie, pomogę złożyć to w całość 🖤
+- Spróbuj od miejsca: gdzie chcesz to widzieć codziennie?
+- Niech dojrzeje, dobry pomysł sam o sobie przypomni)
+
+## біль [авто]
+Коли: боїться болю або питає, чи боляче
+УКР
+- Перші хвилини незвично, далі звикаєш. Багато залежить від місця, куди плануєш?
+- Почни з маленького на передпліччі, це одне зі спокійніших місць. Далі вже зрозумієш себе)
+- Лякає сам біль чи те, що це назавжди? Бо це різні страхи 😅
+- Паузи робимо скільки треба, ніхто нікуди не жене 🖤
+- Страшно тільки до першої лінії, далі вже розмовляємо)
+- Боятись нормально, головне не боятись запитати 🖤
+ПОЛ
+- Pierwsze minuty dziwne, potem się przyzwyczajasz. Dużo zależy od miejsca, gdzie planujesz?
+- Zacznij od czegoś małego na przedramieniu, to jedno ze spokojniejszych miejsc. Potem już będziesz wiedzieć)
+- Straszy sam ból czy to, że na zawsze? Bo to dwa różne strachy 😅
+- Przerwy robimy ile trzeba, nikt nikogo nie goni 🖤
+- Straszno tylko do pierwszej linii, potem już gadamy)
+- Bać się to normalne, ważne, żeby nie bać się zapytać 🖤
+
+## вже має [авто]
+Коли: розповідає, скільки в нього тату
+УКР
+- Нормальна колекція 🖤 Яка з них найулюбленіша?
+- І місце ще лишилось? 👀
+- А наступна вже придумана чи як піде?
+- Є серед них та, яку зараз хочеться переробити?
+ПОЛ
+- Niezła kolekcja 🖤 Która jest ulubiona?
+- I miejsce jeszcze zostało? 👀
+- A następna już wymyślona czy jak wyjdzie?
+- Jest wśród nich taka, którą dziś chcesz poprawić?
+
+## свіжа [авто]
+Коли: щойно зробив тату
+УКР
+- О, вітаю з новою 🖤 Показуй, що вийшло
+- Свіжа ще болить чи вже чешеться?)
+- Легкого загоєння 🖤 Що за робота?
+ПОЛ
+- O, gratulacje nowej 🖤 Pokazuj, co wyszło
+- Świeża jeszcze boli czy już swędzi?)
+- Niech się dobrze goi 🖤 Co to za praca?
+
+## місце [авто]
+Коли: називає місце на тілі
+УКР
+- Там уже щось є чи тільки в планах?
+- Сильне місце 🖤 Щось велике чи маленьке туди бачиш?
+- О, там малюнок добре тримається по формі. Що б туди пішло?
+- Гарний вибір, там робота грає в русі 🖤
+ПОЛ
+- Jest tam już coś czy dopiero w planach?
+- Mocne miejsce 🖤 Widzisz tam coś dużego czy małego?
+- O, tam rysunek ładnie układa się na ciele. Co by tam poszło?
+- Dobry wybór, tam praca gra w ruchu 🖤
+
+## мотив [авто]
+Коли: називає сюжет: дракон, череп, змія, напис
+УКР
+- Класика, яка не старіє 🖤 У чорному чи з кольором?
+- Це можна зробити так, що не буде як у всіх. На яке місце бачиш?
+- Це тільки думка чи вже носиш? 👀
+- О, тут багато залежить від деталей. Ближче реалізм чи графіка?
+- Зайшло 🖤 А чому саме це?
+ПОЛ
+- Klasyka, która się nie starzeje 🖤 Na czarno czy z kolorem?
+- Da się to zrobić tak, żeby nie było jak u wszystkich. Na jakie miejsce?
+- To na razie pomysł czy już nosisz? 👀
+- O, tu dużo zależy od detali. Bliżej realizmu czy grafiki?
+- Siadło 🖤 A czemu akurat to?
+
+## сенс [авто]
+Коли: пише про сенс або красу тату
+УКР
+- По-різному: іноді історія, а іноді просто гарно, і цього досить 🖤
+- Сенс часто приходить потім, коли вже носиш)
+- А у твоїх більше історія чи краса?
+- Головне, щоб тобі подобалось, пояснювати нікому не треба)
+ПОЛ
+- Różnie: czasem historia, a czasem po prostu ładne i to wystarczy 🖤
+- Sens często przychodzi później, jak już nosisz)
+- A u ciebie bardziej historia czy wygląd?
+- Ważne, żeby tobie się podobało, nikomu nie trzeba tłumaczyć)
+
+## не шкодує [авто]
+Коли: пише, чи шкодує про тату
+УКР
+- Оце правильний підхід 🖤 Яка з них найдорожча для тебе?
+- Навіть невдалі потім стають історією)
+- Поважаю. А перша досі подобається?
+ПОЛ
+- I to jest dobre podejście 🖤 Która jest dla ciebie najważniejsza?
+- Nawet te nieudane potem stają się historią)
+- Szanuję. A pierwsza dalej się podoba?
+
+## партак [авто]
+Коли: розповідає про партак або домашнє тату
+УКР
+- Партак з історією теж має право жити 😂 Лишаєш як є чи думаєш перекрити?
+- Показуй, я нічому не здивуюсь 👀
+- У половини майстрів перша робота така сама, все ок)
+ПОЛ
+- Dziara z historią też ma prawo żyć 😂 Zostaje czy myślisz o coverze?
+- Pokazuj, nic mnie nie zdziwi 👀
+- Połowa tatuatorów ma taką pierwszą, spokojnie)
+
+## свій майстер [авто]
+Коли: каже, що вже має свого майстра
+УКР
+- Свій майстер це святе 🖤 Бережи його)
+- Знайти свого це половина успіху. Що плануєте далі?
+- Поважаю. Покажеш потім, що вийшло?
+ПОЛ
+- Swój tatuator to świętość 🖤 Trzymaj się go)
+- Znaleźć swojego to połowa sukcesu. Co planujecie dalej?
+- Szanuję. Pokażesz potem, co wyszło?
+
+## колега [авто]
+Коли: пише інший тату-майстер
+УКР
+- О, колега 🖤 В якому стилі працюєш?
+- Свої люди) Давно в професії?
+- Радий бачити колег у треді 👾 Що зараз найбільше любиш бити?
+ПОЛ
+- O, ktoś z branży 🖤 W jakim stylu robisz?
+- Swoi ludzie) Długo w zawodzie?
+- Miło widzieć kogoś z branży 👾 Co teraz najbardziej lubisz robić?
+
+=== ПРОСТІ КОМЕНТАРІ: відповідає сам ===
+
+## згода [авто]
+Коли: «так», «згодна», «100%», «+»
+УКР
+- О, одна хвиля 🖤
+- Коротко і по ділу)
+- Радий, що не я один так думаю 👾
+- Записав як голос «за» 😄
+- От і я про те)
+- Приємно, коли одразу порозумілись 🖤
+- О, нас таких більшає)
+- Тоді закрили питання 😄
+- Ловлю твоє «так» 👾
+- Потиснув би руку, та ми в тредах)
+ПОЛ
+- O, ta sama fala 🖤
+- Krótko i na temat)
+- Dobrze, że nie tylko ja tak myślę 👾
+- Zapisuję jako głos na „tak” 😄
+- No właśnie o tym mówię)
+- Miło, jak się od razu dogadujemy 🖤
+- O, coraz więcej nas takich)
+- No to temat zamknięty 😄
+- Łapię twoje „tak” 👾
+
+## ні [авто]
+Коли: коротке «ні»
+УКР
+- Чесно, поважаю)
+- Без варіантів, зрозумів 😄
+- Прийнято 👾 Коротко, але зрозуміло
+- Ого, навіть не вагаючись)
+- О, це було швидко 😄
+- Твердо. Мені подобається 🖤
+- Ну, спробувати запитати варто було)
+ПОЛ
+- Szczerze, szanuję)
+- Bez opcji, zrozumiałem 😄
+- Przyjęte 👾 Krótko, ale jasno
+- Oho, nawet bez wahania)
+- O, to było szybkie 😄
+- Twardo. Podoba mi się 🖤
+- No, zapytać było warto)
+
+## похвала [авто]
+Коли: «круто», «клас», «топ»
+УКР
+- Дякую, приємно 🖤
+- О, радий, що зайшло)
+- Дякую 👾 Заходь частіше, буде ще
+- Приємно чути, дякую)
+- Оце мотивує, дякую 🖤
+- Дякую, піду далі робити красу)
+- Від такого день кращий 😄
+- Дякую, ловлю і записую 👾
+ПОЛ
+- Dzięki, miło 🖤
+- O, cieszę się, że siadło)
+- Dzięki 👾 Wpadaj częściej, będzie więcej
+- Miło słyszeć, dzięki)
+- To motywuje, dzięki 🖤
+- Dzięki, lecę robić dalej)
+- Od takich słów dzień lepszy 😄
+- Dzięki, łapię i zapisuję 👾
+
+## дякую [авто]
+Коли: дякує
+УКР
+- Та нема за що 🖤
+- Завжди радий)
+- На здоровʼя 👾
+- Звертайся 🖤
+- Та прошу)
+ПОЛ
+- Nie ma za co 🖤
+- Zawsze spoko)
+- Luz, do usług 👾
+- Polecam się 🖤
+- Proszę bardzo)
+
+## сміх [авто]
+Коли: сміється, жартує у відповідь
+УКР
+- Ну хоч комусь смішно, день не дарма 😄
+- Головне, що весело)
+- Радий, що підняв настрій 👾
+- Сміх продовжує життя, ти вже плюс рік 😄
+- О, свій гумор, вітаю 🖤
+- Я старався)
+- Тримай цей настрій до вечора 👾
+ПОЛ
+- No, chociaż kogoś rozbawiłem, dzień zaliczony 😄
+- Najważniejsze, że wesoło)
+- Cieszę się, że poprawiłem humor 👾
+- Śmiech przedłuża życie, masz rok gratis 😄
+- O, swój humor, witam 🖤
+- Starałem się)
+- Trzymaj ten nastrój do wieczora 👾
+
+## жиза [авто]
+Коли: «жиза», «знайомо», «ріл»
+УКР
+- Отож, не ти один і не я один)
+- Клуб таких, як ми, вже можна відкривати 👾
+- Прямо з життя списано 😄
+- Рідна душа 🖤
+- Боляче, але правда 😄
+- Думав, це тільки в мене)
+- Обіймаю, розумію 🖤
+ПОЛ
+- No właśnie, jest nas więcej)
+- Można już zakładać klub takich jak my 👾
+- Życie samo pisze te posty 😄
+- Bratnia dusza 🖤
+- Boli, ale prawda 😄
+- Myślałem, że tylko ja tak mam)
+- Przytulam, rozumiem 🖤
+
+## кава [авто]
+Коли: кава, чай, енергетик
+УКР
+- О котрій вже стоп, щоб потім заснути?
+- Прийнято ☕ Без цього день не стартує)
+- Скільки за день виходить, якщо чесно?
+- Тримаємось на цьому всі 👾
+- З цукром чи по-дорослому?)
+- Кава з ранку, розмови потім 🖤
+- Скільки чашок до першого «доброго ранку»? 😄
+ПОЛ
+- O której już stop, żeby potem zasnąć?
+- Przyjęte ☕ Bez tego dzień nie rusza)
+- Ile dziennie wychodzi, tak szczerze?
+- Wszyscy na tym jedziemy 👾
+- Z cukrem czy po dorosłemu?)
+- Najpierw kawa, potem rozmowy 🖤
+- Ile kubków do pierwszego „dzień dobry”? 😄
+
+## музика [авто]
+Коли: трек, гурт, альбом
+УКР
+- Додав у список, увечері послухаю 🎧
+- О, на сеансі таке б зайшло 🖤
+- Прийнято 🎧 Що ще з цього радиш?
+- Це під дорогу чи під настрій?
+- О, смак є 🖤
+- Це на перший раз чи вже на повторі тиждень?)
+- Під таке добре малювати 👾
+ПОЛ
+- Dodane do listy, wieczorem odsłucham 🎧
+- O, na sesji by to siadło 🖤
+- Przyjęte 🎧 Co jeszcze z tego polecasz?
+- To do jazdy czy pod nastrój?
+- O, gust jest 🖤
+- To pierwszy raz czy już tydzień na zapętleniu?)
+- Przy tym dobrze się rysuje 👾
+
+## їжа [авто]
+Коли: кебаб, ресторан, страва
+УКР
+- Тепер я голодний, дякую 😄
+- Записав, перевірю) Що там брати першим?
+- Оце важлива інформація 👾
+- З гострим чи без?)
+- Поважаю вибір 🖤
+- А опівночі теж відкрито? 😄
+ПОЛ
+- No i teraz jestem głodny, dzięki 😄
+- Zapisane, sprawdzę) Co tam brać na pierwszy raz?
+- To jest ważna informacja 👾
+- Z ostrym czy bez?)
+- Szanuję wybór 🖤
+- A o północy też otwarte? 😄
+
+## авто [авто]
+Коли: машина, мотоцикл, таксі, метро
+УКР
+- Комфорт понад усе, розумію)
+- Прийнято 🏁 А вночі так само?
+- Нормальний вибір 👾
+- Довезло і добре 😄
+- Головне, щоб музика грала дорогою)
+ПОЛ
+- Komfort przede wszystkim, rozumiem)
+- Przyjęte 🏁 A w nocy tak samo?
+- Dobry wybór 👾
+- Dowiozło i dobrze 😄
+- Najważniejsze, żeby po drodze grała muzyka)
+
+## дім [авто]
+Коли: диван, сон, залишуся вдома
+УКР
+- Найкращий план, як на мене 🖤
+- Диван ще нікого не підводив 😄
+- Спокій теж треба заслужити)
+- Плед, чай і нікого, розумію)
+- О, план без дрескоду 😄
+ПОЛ
+- Najlepszy plan, jak dla mnie 🖤
+- Kanapa jeszcze nikogo nie zawiodła 😄
+- Na spokój też trzeba zasłużyć)
+- Koc, herbata i nikogo, rozumiem)
+- O, plan bez dress code’u 😄
+
+## тварини [авто]
+Коли: кіт, собака
+УКР
+- О, тут без фото не рахується 👀
+- Головний у домі, все ясно 🖤
+- Як звати?
+- Передавай лапі привіт 🖤
+- І хто кого дресирує?)
+ПОЛ
+- O, bez zdjęcia się nie liczy 👀
+- Szef w domu, wszystko jasne 🖤
+- Jak ma na imię?
+- Pozdrów łapkę 🖤
+- I kto kogo tresuje?)
+
+## кіно [авто]
+Коли: фільм, серіал, книга, аніме
+УКР
+- Записав, на вечір є чим зайнятись)
+- О, а якби брати звідти один кадр на тату, то який? 👀
+- Перший раз чи вже передивляєшся по колу?
+- Без спойлерів, я ще не бачив 😄
+- Під попкорн чи під сльози?)
+ПОЛ
+- Zapisane, jest co robić wieczorem)
+- O, a gdyby wziąć stamtąd jeden kadr na tatuaż, to który? 👀
+- Pierwszy raz czy już leci po raz kolejny?
+- Bez spoilerów, jeszcze nie widziałem 😄
+- Pod popcorn czy pod łzy?)
+
+## коротка відповідь [авто]
+Коли: коротко відповідає на питання з поста, і жоден розділ вище не підійшов
+УКР
+- Зрозумів тебе 👾
+- Чесна відповідь, поважаю)
+- О, цікаво. Розкажеш більше?
+- Щось у цьому є)
+- Записав твій варіант 🖤
+- Такий варіант теж приймається 😄
+- Прийнято без питань 😄
+- О, такого ще не було)
+- Чекай, а чому саме так?
+- Плюс один за сміливість 🖤
+- Несподівано, але логічно 👾
+- Такого я не чекав 😄
+- Оце по-нашому)
+- Взяв на замітку 👾
+- Гарно сказано 🖤
+- Добре, переконливо)
+- І давно ти так думаєш?
+- Ну все, тепер я теж про це думаю 😄
+- Є в цьому своя краса 🖤
+ПОЛ
+- Rozumiem cię 👾
+- Szczera odpowiedź, szanuję)
+- O, ciekawe. Opowiesz więcej?
+- Coś w tym jest)
+- Zapisuję twoją wersję 🖤
+- Taka odpowiedź też się liczy 😄
+- Przyjęte bez pytań 😄
+- O, takiego jeszcze nie było)
+- Czekaj, a czemu akurat tak?
+- Plus jeden za odwagę 🖤
+- Nieoczekiwane, ale logiczne 👾
+- Tego się nie spodziewałem 😄
+- To po naszemu)
+- Biorę pod uwagę 👾
+- Ładnie powiedziane 🖤
+- Dobra, przekonujące)
+- I długo już tak myślisz?
+- No i teraz też o tym myślę 😄
+
+## емодзі [авто]
+Коли: лише смайли, без слів
+УКР
+- Мова, яку розуміють усі 😄
+- Прочитав між смайлами 👀
+- Без слів, але зрозуміло 🖤
+- Прийом, сигнал отримано 👾
+- Лаконічно)
+- А якщо словами? 👀
+- Оце я розумію, відповідь 😄
+ПОЛ
+- Język, który rozumieją wszyscy 😄
+- Przeczytane między emotkami 👀
+- Bez słów, a jasne 🖤
+- Odbiór, sygnał dotarł 👾
+- Zwięźle)
+- A gdyby słowami? 👀

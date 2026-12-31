@@ -18,7 +18,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from .planner import (Account, BANK_FIELDS, LOG_FIELDS, choose_location, choose_topic, dated_plan, final_text,
-                      fresh_left, is_dated, mark_used, pick, pending, plan_slots, queue_end, ok_log, read_csv, write_csv)
+                      fresh_left, is_dated, lang_off, mark_used, pick, pending, plan_slots, queue_end, ok_log, read_csv, write_csv)
 
 ROOT = Path(__file__).resolve().parent.parent
 LOGS = ROOT / "logs"
@@ -108,7 +108,7 @@ def cmd_status(cfg, accs):
         left = (end - now) if end and end > now else timedelta(0)
         print(f"{acc.name}: черга до {end:%d.%m %H:%M}" if end else f"{acc.name}: черга порожня",
               f"| у черзі {pending(lg, now)}/{acc.max_scheduled} | запас {left.total_seconds()/3600:.1f} год"
-              f" | нових тредів у базі: {fresh_left(bank)}")
+              f" | нових тредів у базі: {fresh_left(bank, acc)}")
 
 
 def ids_of(pairs):
@@ -343,7 +343,7 @@ def fill_account(pw, cfg, acc, dry=False, limit=None):
     finally:
         ctx.close()
         if added:
-            log(f"[{acc.name}] додано {added}, нових тредів у базі лишилось {fresh_left(bank)}")
+            log(f"[{acc.name}] додано {added}, нових тредів у базі лишилось {fresh_left(bank, acc)}")
 
 
 def cmd_plan(cfg, acc):
@@ -374,6 +374,9 @@ def cmd_batch(cfg, acc, path, save):
     taken = {t for t, _ in dated_plan(acc, bank, lg, now, 0)["ready"]} | {
         datetime.fromisoformat(r["scheduled_for"]) for r in ok_log(lg)}
     err, warn = B.check(rows, missing, bank, taken, now, cfg.get("min_lead_minutes", 20))
+    off = [r for r in B.to_bank(rows, number, Path(path).name) if lang_off(acc, r)]
+    if off:
+        warn.append(f"мову вимкнено для цього акаунта (skip_langs), у чергу не підуть: {len(off)}")
     print(f"{acc.name}, збірка {number}: {len(rows)} тредів, помилок {len(err)}, попереджень {len(warn)}")
     for x in err:
         print("  ПОМИЛКА:", x)

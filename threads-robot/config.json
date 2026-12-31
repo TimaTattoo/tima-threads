@@ -9,6 +9,7 @@
     {
       "name": "Tima Tattoo",
       "batch_prefix": "TIMA",
+      "skip_langs": ["російська"],
       "hold_undated": true,
       "enabled": true,
       "expected_username": "_tima.tattoo_",

@@ -193,3 +193,19 @@ def test_results_collected_for_notification(monkeypatch):
     M.RESULTS.clear(); UI.fail_at, UI.error = 1, RuntimeError("boom")
     M.fill_account(None, cfg, a)
     assert M.RESULTS["A"]["added"] == 1 and "помилка" in M.RESULTS["A"]["problem"]
+
+
+def test_switched_off_language_is_never_queued(monkeypatch):
+    """Tima 30.12: російські треди не йдуть у чергу, ні звичайні, ні з точним часом."""
+    from robot.planner import dated_plan, fresh_left, pick
+    data = [{"id": "R1", "text": "по-русски", "lang": "російська"}, {"id": "U1", "text": "українською", "lang": "українська"},
+            {"id": "P1", "text": "po polsku", "lang": "польська"}]
+    cfg, acc, tmp = make_env(monkeypatch, data, skip_langs=["російська"])
+    M.fill_account(None, cfg, acc)
+    assert sorted(c["text"] for c in UI.calls) == ["po polsku", "українською"]
+    dated = [dict(r, publish_at="2026-12-22 12:0%d" % n, times_used="0", status="ready") for n, r in enumerate(data)]
+    assert [r["id"] for _, r in dated_plan(acc, dated, [], datetime(2026, 12, 21, 7, 0))["ready"]] == ["U1", "P1"]
+    fresh = [dict(r, times_used="0", status="ready") for r in data]
+    assert fresh_left(fresh, acc) == 2 and fresh_left(fresh) == 3
+    acc.skip_langs = []                              # без налаштування все як раніше
+    assert pick(acc, fresh, 1)[0]["id"] == "R1"

@@ -1,0 +1,12 @@
+telegram.json
+claude_key.txt
+bot_state.json
+bot_state.tmp
+history.jsonl
+bot.lock
+log.txt
+for_claude.txt
+from_claude.txt
+power_before.json
+*.png
+__pycache__/

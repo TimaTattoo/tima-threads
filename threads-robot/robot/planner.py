@@ -41,6 +41,7 @@ class Account:
     night_to: str = ""                                     # з 25 постів дотягнула до ранку
     night_step_minutes: int = 0                            # 0 = вимкнено
     hold_undated: bool = False                             # пауза для тредів без точного часу
+    skip_langs: list = field(default_factory=list)         # мови тредів, які не ставити в чергу, напр. ["російська"]
     batch_prefix: str = ""                                 # назва проєкту у файлах збірок: TIMA_zbirka_004_…
     extra: dict = field(default_factory=dict)
 
@@ -115,6 +116,11 @@ def parse_when(s):
     return t.replace(second=0, microsecond=0)
 
 
+def lang_off(acc, row):
+    """Мову треду вимкнено для цього акаунта (skip_langs у config.json)."""
+    return (row.get("lang") or "").strip().lower() in {x.strip().lower() for x in acc.skip_langs}
+
+
 def is_dated(row):
     return bool((row.get("publish_at") or "").strip())
 
@@ -134,7 +140,7 @@ def dated_plan(acc, bank, log, now, min_lead_minutes=20):
     for r in bank:
         if not is_dated(r) or r["id"] in ids or _i(r.get("times_used")) > 0 or not (r.get("text") or "").strip():
             continue
-        if (r.get("status") or "").strip().lower() in SKIP:
+        if (r.get("status") or "").strip().lower() in SKIP or lang_off(acc, r):
             continue
         if not acc.giveaway_active and (r.get("condition") or "").strip() == "розіграш":
             continue
@@ -199,7 +205,7 @@ def pick(acc, bank, run_number, exclude=()):
         fam = (r.get("variant_of") or "").strip() or r["id"]
         return fam not in fam_last or run_number - fam_last[fam] >= acc.repeat_after_runs
 
-    usable = [r for r in bank if (r.get("status") or "").strip().lower() not in SKIP
+    usable = [r for r in bank if (r.get("status") or "").strip().lower() not in SKIP and not lang_off(acc, r)
               and (r.get("text") or "").strip() and not is_dated(r)
               and (acc.giveaway_active or (r.get("condition") or "").strip() != "розіграш")
               and r["id"] not in exclude]
@@ -218,8 +224,8 @@ def mark_used(row, run_number):
     row["status"] = "scheduled"
 
 
-def fresh_left(bank):
-    return sum(1 for r in bank if _i(r.get("times_used")) == 0
+def fresh_left(bank, acc=None):
+    return sum(1 for r in bank if _i(r.get("times_used")) == 0 and not (acc and lang_off(acc, r))
                and (r.get("status") or "").strip().lower() not in SKIP)
 
 

@@ -1,0 +1,16 @@
+{
+  "name": "Tima Tattoo",
+  "me": "_tima.tattoo_",
+  "theme": "tattoo",
+  "langs": ["uk", "pl"],
+  "fallback": "uk",
+  "auto_run": 10,
+  "auto_day": 40,
+  "follow_run": 5,
+  "follow_day": 20,
+  "ai_day": 40,
+  "model": "claude-haiku-5-5",
+  "minute": 5,
+  "old": "../../threads-alerts",
+  "about": "Тіма, тату-майстер, працює у Варшаві. Стиль: blackwork, готичний леттеринг, whip shading, trash polka. Пише від першої особи однини, на «ти», просто, з легким гумором, без пафосу. Якщо людина хоче тату, веди до ідеї, місця й розміру і клич у дірект або в інсту @_tima.tattoo_, але не в кожній відповіді."
+}
